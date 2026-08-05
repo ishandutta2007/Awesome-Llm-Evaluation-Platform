@@ -16,13 +16,13 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
+## 📑 Table of Contents
 - [SaaS/Hosted Platforms](#saas-products)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing & Free Tier Limits | Company Size |
 | :--- | :--- | :--- | :--- |
@@ -35,7 +35,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Confident AI](https://www.confident-ai.com/)** | Commercial platform built on DeepEval offering collaborative evaluation suites, dataset management, guardrails, production monitoring, and cross-functional workflows. | Free tier: 5 test runs/week, 2 seats, 1 GB data. Paid plans start at $200/mo. | Early Stage |
 | **[Humanloop](https://humanloop.com/)** | Prompt management and evaluation platform focused on human-in-the-loop annotation, production monitoring, and iterative improvement of LLM applications. | *Acquired/Inactive.* (Historically offered free trial with 50 eval runs, 10k logs/mo, 2 seats). | Acquired |
 
-## Open-Source GitHub Projects
+## 🌐 Open-Source GitHub Projects
 
 - **[MLflow](https://github.com/mlflow/mlflow)** [![Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Widely adopted open-source MLOps platform with strong LLM and agent evaluation capabilities.
@@ -81,7 +81,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: Combine **DeepEval** or **Ragas** for metrics, **Arize Phoenix** / **Langfuse** / **Opik** for tracing and observability, **Promptfoo** for CI regression and security testing, and **TruLens** for feedback functions. Pair with local LLMs (Ollama) for cost-effective LLM-as-judge scoring and self-hosted datasets.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -90,7 +90,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - LLM evaluation tools should be used with appropriate human oversight, especially for high-stakes applications. Metrics are approximate and can themselves contain biases or hallucinations.
