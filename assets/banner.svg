@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4facfe"><animate attributeName="stop-color" values="#4facfe;#00f2fe;#4facfe" dur="5s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#00f2fe"><animate attributeName="stop-color" values="#00f2fe;#4facfe;#00f2fe" dur="5s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)" rx="15"/>
+  <text x="50%" y="40%" font-family="sans-serif" font-size="40" fill="white" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Awesome LLM Evaluation Platform</text>
+  <text x="50%" y="70%" font-family="sans-serif" font-size="20" fill="white" text-anchor="middle" dominant-baseline="middle">Curated list of evaluation, tracing &amp; observability platforms</text>
+</svg>
