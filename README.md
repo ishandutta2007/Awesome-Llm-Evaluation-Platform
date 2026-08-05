@@ -2,7 +2,7 @@
 
 # Awesome-Llm-Evaluation-Platform
 
-Discover the best LLM evaluation platforms, observability tools, and RAG metrics with this curated awesome list. Find top SaaS and Open-Source solutions for large language models.
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> Discover the best LLM evaluation platforms, observability tools, and RAG metrics with this curated awesome list. Find top SaaS and Open-Source solutions for large language models.
 
 
 # Top LLM Evaluation Platform Ecosystem
