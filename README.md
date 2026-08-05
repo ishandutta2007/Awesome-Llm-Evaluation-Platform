@@ -2,6 +2,9 @@
 
 # Awesome-Llm-Evaluation-Platform
 
+Discover the best LLM evaluation platforms, observability tools, and RAG metrics with this curated awesome list. Find top SaaS and Open-Source solutions for large language models.
+
+
 # Top LLM Evaluation Platform Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
