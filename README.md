@@ -31,6 +31,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 | Platform | Description | Pricing & Free Tier Limits | Company Size |
 | :--- | :--- | :--- | :--- |
+| **[Noveum](https://noveum.ai/)** | Hosted agent tracing and evaluation platform. Builds evaluation datasets from real interactions and compares model quality, latency, and cost. | Free tier and paid plans; [current pricing](https://noveum.ai/en/pricing). | Not disclosed |
 | **[LangSmith](https://smith.langchain.com/)** | LangChain’s platform for tracing, datasets, evaluation, and experiment tracking. Deeply integrated with LangChain/LangGraph for agent and chain evaluation. | Free tier: 5,000 traces/mo, 1 seat, 14-day retention. | $200M+ Valuation |
 | **[Arize AX](https://arize.com/)** | Enterprise AI observability and evaluation platform with production monitoring, online/offline evals, and strong support for agents and frontier models (complements open-source Phoenix). | Free tier: 25,000 traces/mo, 1 GB storage, 15-day retention. Pro plan starts at $50/mo. | $100M+ Valuation |
 | **[Galileo](https://www.galileo.ai/)** | AI observability and evaluation platform focused on research-backed metrics, real-time guardrails, hallucination indexing, and production insights for GenAI applications. | Free tier: 5,000 traces/mo. Pro plan starts at $100/mo. | $50M+ Valuation |
