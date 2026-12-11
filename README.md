@@ -75,6 +75,9 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[Opik (Comet)](https://github.com/comet-ml/opik)** [![Stars](https://img.shields.io/github/stars/comet-ml/opik?style=social&color=white)](https://github.com/comet-ml/opik/stargazers)  
   Open-source LLM evaluation and observability platform for tracing, automated evaluations, RAG systems.
 
+- **[Agent Eval Harness Lite](https://github.com/jrzh0714/agent-eval-harness-lite)** [![Stars](https://img.shields.io/github/stars/jrzh0714/agent-eval-harness-lite?style=social&color=white)](https://github.com/jrzh0714/agent-eval-harness-lite/stargazers)  
+  Free deterministic-first LLM agent evaluation kit (MIT code / CC BY 4.0 dataset) with 10 labelled cases, a Python standard-library-only runner, and a threshold CI gate at $0/run locally; optional buyer-key LLM judging is advisory only.
+
 ### Additional Strong Open-Source Options
 
 - **OpenAI Evals** and community forks for standardized benchmark-style evaluation.
